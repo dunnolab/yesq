@@ -1,0 +1,51 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "Yes, Q-learning Helps Offline In-Context RL"
+type: software
+license: Apache-2.0
+authors:
+  - family-names: Tarasov
+    given-names: Denis
+  - family-names: Nikulin
+    given-names: Alexander
+  - family-names: Zisman
+    given-names: Ilya
+  - family-names: Klepach
+    given-names: Albina
+  - family-names: Polubarov
+    given-names: Andrei
+  - family-names: Lyubaykin
+    given-names: Nikita
+  - family-names: Derevyagin
+    given-names: Alexander
+  - family-names: Kiselev
+    given-names: Igor
+  - family-names: Kurenkov
+    given-names: Vladislav
+date-released: 2025-02-24
+url: "https://arxiv.org/abs/2502.17666"
+preferred-citation:
+  type: article
+  title: "Yes, Q-learning Helps Offline In-Context RL"
+  authors:
+    - family-names: Tarasov
+      given-names: Denis
+    - family-names: Nikulin
+      given-names: Alexander
+    - family-names: Zisman
+      given-names: Ilya
+    - family-names: Klepach
+      given-names: Albina
+    - family-names: Polubarov
+      given-names: Andrei
+    - family-names: Lyubaykin
+      given-names: Nikita
+    - family-names: Derevyagin
+      given-names: Alexander
+    - family-names: Kiselev
+      given-names: Igor
+    - family-names: Kurenkov
+      given-names: Vladislav
+  journal: "arXiv preprint arXiv:2502.17666"
+  year: 2025
+  doi: "10.48550/arXiv.2502.17666"

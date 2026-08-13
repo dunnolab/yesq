@@ -1,0 +1,47 @@
+project: yes-q-learning-offline-icrl
+group: HCV-IC-TD3BC
+name: ic-td3bc-hcv
+
+env_name: HalfCheetahVel-v0
+learning_histories_path: data/HCV_100_1
+checkpoints_path: checkpoints
+
+hidden_dim: 512
+num_layers: 4
+num_heads: 4
+seq_len: 100
+attention_dropout: 0.1
+embedding_dropout: 0.1
+residual_dropout: 0.5
+normalize_qk: false
+pre_norm: true
+
+learning_rate: 0.0003
+betas: [0.9, 0.99]
+weight_decay: 0.0
+clip_grad: 1.0
+subsample: 2
+batch_size: 512
+update_epochs: 15
+num_workers: 4
+label_smoothing: 0.0
+data_order: default
+data_uniform_sample: false
+
+use_iql: false
+use_iql_vf: false
+discount: 0.9
+bc_weight: 0.3
+soft_update_rate: 0.005
+policy_noise: 0.2
+noise_clip: 0.5
+policy_freq: 1
+reward_multiplier: 1.0
+use_ln: false
+
+eval_episodes: 4
+eval_train_goals: 10
+eval_test_goals: 100
+train_seed: 42
+data_seed: 0
+eval_seed: 42

@@ -1,0 +1,45 @@
+project: yes-q-learning-offline-icrl
+group: DR9-IC-IQL
+name: ic-iql-dr9
+
+env_name: Dark-Room-9x9-v0
+learning_histories_path: data/DR9_70_5
+checkpoints_path: checkpoints
+
+hidden_dim: 512
+num_layers: 4
+num_heads: 4
+seq_len: 120
+attention_dropout: 0.5
+embedding_dropout: 0.1
+residual_dropout: 0.1
+normalize_qk: false
+pre_norm: true
+
+learning_rate: 0.0003
+betas: [0.9, 0.99]
+weight_decay: 0.0
+clip_grad: 1.0
+subsample: 4
+batch_size: 512
+update_epochs: 30
+num_workers: 4
+label_smoothing: 0.3
+data_order: default
+data_uniform_sample: false
+
+use_iql: true
+use_iql_vf: false
+iql_tau: 0.9
+iql_beta: 3.0
+discount: 0.7
+bc_weight: 0.3
+soft_update_rate: 0.005
+reward_multiplier: 1.0
+
+eval_episodes: 100
+eval_train_goals: 10
+eval_test_goals: 50
+train_seed: 42
+data_seed: 0
+eval_seed: 42
